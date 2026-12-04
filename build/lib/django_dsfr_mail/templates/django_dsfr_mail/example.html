@@ -1,0 +1,11 @@
+{% extends "email-frame.html" %}
+{% load static %}
+
+{% block body %}
+    {% comment %} Ici, inclure tous les blocs que vous voulez {% endcomment %}
+    {% include "blocks/3-header.html" %}
+
+    {% include "blocks/9-section-title-white.html" with email_section_title="Titre de la section" email_section_title_hook="Texte d'accroche" %}
+
+    {% include "blocks/25-footer.html" %}
+{% endblock body %}

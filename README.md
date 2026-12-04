@@ -35,10 +35,10 @@ Par exemple :
 {% extends "django_dsfr_mail/email-frame.html" %}
 
 {% block body %}
-    {% include "django_dsfr_mail/blocks/header.html" %}
+    {% include "django_dsfr_mail/blocks/3-header.html" %}
 
-    {% include "django_dsfr_mail/blocks/text-blue.html" %}
+    {% include "django_dsfr_mail/blocks/12-text-blue.html" %}
 
-    {% include "django_dsfr_mail/blocks/footer.html" %}
+    {% include "django_dsfr_mail/blocks/25-footer.html" %}
 {% endblock body %}
 ```
