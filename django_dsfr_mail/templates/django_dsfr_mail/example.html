@@ -1,13 +1,13 @@
-{% extends "skeleton.html" %}
+{% extends "email-frame.html" %}
 {% load static %}
 
 {% block body %}
 
 {% comment %} Ici, inclure tous les blocs que vous voulez {% endcomment %}
-{% include "blocks/header" %}
+{% include "blocks/header.html" %}
 
-{% include "blocks/section" %}
+{% include "blocks/section.html" %}
 
-{% include "blocks/9-section-title-white" with email_section_title_white="Titre de la section" email_section_title_hook="Texte d'accroche" %}
+{% include "blocks/9-section-title-white.html" with email_section_title_white="Titre de la section" email_section_title_hook="Texte d'accroche" %}
 
 {% endblock body %}
