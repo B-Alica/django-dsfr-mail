@@ -1,0 +1,98 @@
+{# Titre, soit sans image, soit avec #}
+{% if not email_title_image %}
+<table style="min-width:100%!important;width:100%;" data-module="En-tête" data-label="En-tête" width="100%"
+cellspacing="0" cellpadding="0" role="presentation" border="0" bgcolor="#ffffff" class="wlkm-mw darkmode">
+    <tr>
+        <td align="center">
+        <table
+            style="min-width:620px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; background:linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(234,234,234,1) 5%, rgba(234,234,234,1) 95%, rgba(255,255,255,1) 100%);"
+            width="620" cellspacing="0" cellpadding="0" role="presentation" border="0" align="center"
+            class="wlkm-mw darkmode">
+            <tr>
+            <td align="center">
+                <table
+                style="min-width:600px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:600px;border-left:1px #e5e5e5 solid; border-right:1px #e5e5e5 solid;"
+                class="wlkm-mw darkmode-3" width="600" cellspacing="0" cellpadding="0" role="presentation" border="0"
+                bgcolor="#ECECFE" align="center">
+                <tr>
+                    <td>
+                    <table
+                        style="margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:496px;"
+                        class="wlkm-cl darkmode" width="496" cellspacing="0" cellpadding="0" role="presentation"
+                        border="0" bgcolor="#ECECFE" align="center">
+                        <tr>
+                        <td class="darkmode" width="496" align="left" valign="top"
+                            style="padding:20px 10px 20px 10px;line-height: 32px;font-size: 24px;color: #161616; font-family: 'Marianne', Arial, Helvetica, sans-serif;">
+                            <span
+                            style="font-family: 'Marianne', Arial, Helvetica, sans-serif !important;"><strong>{{ email_title }}</strong></span>
+                        </td>
+                        </tr>
+                    </table>
+                    </td>
+                </tr>
+                </table>
+            </td>
+            </tr>
+        </table>
+        </td>
+    </tr>
+</table>
+{% else %}
+<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#ffffff"
+class="wlkm-mw darkmode" style="min-width:100%!important;width:100%;" role="presentation"
+data-module="En-tête - Illustration" data-label="En-tête - Illustration">
+    <tr>
+        <td align="center">
+        <table
+            style="min-width:620px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; background:linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(234,234,234,1) 5%, rgba(234,234,234,1) 95%, rgba(255,255,255,1) 100%);"
+            width="620" cellspacing="0" cellpadding="0" role="presentation" border="0" align="center"
+            class="wlkm-mw darkmode">
+            <tr>
+            <td align="center">
+                <table
+                style="min-width:600px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:600px;border-left:1px #e5e5e5 solid; border-right:1px #e5e5e5 solid;"
+                class="wlkm-mw darkmode-3" width="600" cellspacing="0" cellpadding="0" role="presentation" border="0"
+                bgcolor="#ECECFE" align="center">
+                <tr>
+                    <td align="center">
+                    <table style="border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:496px;"
+                        class="wlkm-cl darkmode" width="496" cellspacing="0" cellpadding="0" role="presentation"
+                        border="0" bgcolor="#ECECFE" align="center">
+                        <tr>
+                        <td>
+                            <table
+                            style="border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:331px;"
+                            class="wlkm-cl darkmode" width="331" cellspacing="0" cellpadding="0" role="presentation"
+                            border="0" bgcolor="#ECECFE" align="left">
+                            <tr>
+                                <td class="darkmode" width="331" align="left" valign="top"
+                                style="padding:40px 10px 40px 10px;line-height: 32px;font-size: 24px;color: #161616; font-family: 'Marianne', Arial, Helvetica, sans-serif;">
+                                <span
+                                    style="font-family: 'Marianne', Arial, Helvetica, sans-serif !important;"><strong>{{ email_title }}</strong></span>
+                                </td>
+                            </tr>
+                            </table>
+                            <table
+                            style="border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:160px;"
+                            class="wlkm-cl darkmode" width="160" cellspacing="0" cellpadding="0" role="presentation"
+                            border="0" bgcolor="#ECECFE" align="right">
+                            <tr>
+                                <td align="center" valign="middle"
+                                style="vertical-align:middle; padding: 0px 0px 20px 0px;"><img
+                                    src="{{ email_title_image }}" width="140" height="auto" alt="{{ email_title_alt_text_for_image }}"
+                                    style="display:block;" border="0" class=""></td>
+                            </tr>
+                            </table>
+                        </td>
+                        </tr>
+                    </table>
+                    </td>
+                </tr>
+                </table>
+            </td>
+            </tr>
+        </table>
+        </td>
+    </tr>
+</table>
+{% endif %}

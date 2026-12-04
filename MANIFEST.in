@@ -1,0 +1,1 @@
+recursive-include django_dsfr_mail/templates *

@@ -1,0 +1,36 @@
+{# Message invitant à lire la version en ligne #}
+{% if email_online_version %}
+<table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" bgcolor="#ffffff" class="darkmode"
+style="min-width:100%!important;width:100%;" role="presentation">
+    <tr>
+        <td align="center">
+        <table
+            style="min-width:600px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:600px;"
+            class="wlkm-mw darkmode" width="600" cellspacing="0" cellpadding="0" role="presentation" border="0"
+            bgcolor="#ffffff" align="center">
+            <tr>
+            <td>
+                <table
+                style="margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:496px;"
+                class="wlkm-cl darkmode" width="496" cellspacing="0" cellpadding="0" role="presentation" border="0"
+                bgcolor="#ffffff" align="center">
+                <tr>
+                    <td height="4" style="line-height: 4px; font-size: 4px;height:4px;">&nbsp;</td>
+                </tr>
+                <tr>
+                    <td class="darkmode-1" align="left" valign="middle"
+                    style="line-height: 18px; font-size: 12px; color: #6b6b6b; font-family: 'Marianne', Arial, Helvetica, sans-serif; padding-bottom:10px;">
+                    Si vous ne parvenez pas à lire ce courriel, <a href="{{ email_online_version }}"
+                        style="color: #6b6b6b; text-decoration: underline;" class="darkmode-1" spellcheck="false"
+                        target="_blank"><span
+                        style="font-family: 'Marianne', Arial, Helvetica, sans-serif !important;">vous pouvez consulter
+                        la version en ligne.</span></a></td>
+                </tr>
+                </table>
+            </td>
+            </tr>
+        </table>
+        </td>
+    </tr>
+</table>
+{% endif %}

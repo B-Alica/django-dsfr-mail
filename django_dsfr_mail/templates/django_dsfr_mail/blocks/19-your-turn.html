@@ -1,0 +1,84 @@
+{# Bloc A votre tour #}
+{% if email_your_turn_title %}
+  <table style="min-width:100%!important;width:100%;" width="100%" cellspacing="0" cellpadding="0" role="presentation"
+    border="0" bgcolor="#ffffff" class="darkmode">
+    <tr>
+      <td align="center">
+        <table
+          style="min-width:620px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt; background:linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(234,234,234,1) 5%, rgba(234,234,234,1) 95%, rgba(255,255,255,1) 100%);"
+          width="620" cellspacing="0" cellpadding="0" role="presentation" border="0" align="center"
+          class="wlkm-mw darkmode">
+          <tr>
+            <td align="center">
+              <table
+                style="min-width:600px;margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:600px;border-left:1px #e5e5e5 solid; border-right:1px #e5e5e5 solid;"
+                class="wlkm-mw darkmode-3" width="600" cellspacing="0" cellpadding="0" role="presentation" border="0"
+                bgcolor="#F5F5FE" align="center">
+                <tr>
+                  <td style="padding:0px 0px 20px 0px;">
+                    <table
+                      style="margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:496px;"
+                      class="wlkm-cl darkmode" width="496" cellspacing="0" cellpadding="0" role="presentation"
+                      border="0" bgcolor="#F5F5FE" align="center">
+                      <tr>
+                        <td class="{% if not email_your_turn_button_label %}wlkm-cl {% endif %}darkmode-1" align="left" valign="top"
+                          style="padding:10px 10px 10px 10px;line-height: 24px;font-size: 18px;color: #3A3A3A; font-family: 'Marianne', Arial, Helvetica, sans-serif;">
+                          <span style="font-family: 'Marianne', Arial, Helvetica, sans-serif !important;"><strong>{{ email_your_turn_title }}</strong></span>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td align="center">
+                          <table
+                            style="margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:340px;"
+                            class="wlkm-cl darkmode" width="340" cellspacing="0" cellpadding="0" role="presentation"
+                            border="0" bgcolor="#F5F5FE" align="left">
+                            <tr>
+                              <td class="{% if not email_your_turn_button_label %}wlkm-cl {% endif %}darkmode-1" align="left" valign="top"
+                                style="padding:10px 10px 20px 10px;line-height: 21px;font-size: 14px;color: #3A3A3A; font-family: 'Marianne', Arial, Helvetica, sans-serif;">
+                                <span style="font-family: 'Marianne', Arial, Helvetica, sans-serif !important;">{{ email_your_turn_text }}</span>
+                              </td>
+                            </tr>
+                            {% if email_your_turn_button_label %}
+                            <tr>
+                              <td>
+                                <table style="margin: 0px auto; border-collapse: initial; border:solid 1px #000091; "
+                                  align="left" width="" cellpadding="0" role="presentation" cellspacing="0" border="0"
+                                  class="darkmode" bgcolor="#F5F5FE">
+                                  <tr>
+                                    <td
+                                      style="font-size: 14px; line-height: 24px; font-family: 'Marianne', Arial, Helvetica, sans-serif; height:32px; padding: 0px 16px 0px 16px;"
+                                      align="center" bgcolor="#F5F5FE" class="darkmode-button-secondary"><a
+                                        class="darkmode-button-color-secondary" href="{{ email_your_turn_button_link }}"
+                                        style="color: #000091; text-decoration: none;" target="_blank"
+                                        spellcheck="false"><span
+                                          style="font-family: 'Marianne', Arial, Helvetica, sans-serif !important;">{{ email_your_turn_button_label }}</span></a>
+                                    </td>
+                                  </tr>
+                                </table>
+                              </td>
+                            </tr>
+                            {% endif %}
+                          </table>
+                          <table
+                            style="margin:0 auto; border-collapse:collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;width:140px;"
+                            class="wlkm-cl darkmode" width="140" cellspacing="0" cellpadding="0" role="presentation"
+                            border="0" bgcolor="#F5F5FE" align="right">
+                            <tr>
+                              <td width="130" align="center" valign="top"><img src="{{ email_your_turn_image }}" alt="{{ email_your_turn_image_alt_text }}"
+                                  width="130" height="130" style="display: Block; max-width:130px;" border="0" class="">
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+{% endif %}
