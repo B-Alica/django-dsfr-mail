@@ -17,7 +17,7 @@ INSTALLED_APPS = [
 ]
 ```
 
-2. Créez vos templates d'email en héritant (extends) de django_dsfr_mail/email-frame.html comme ceci :
+2. Créez vos templates d'email en héritant (`extends`) de `django_dsfr_mail/email-frame.html` comme ceci :
 
 ```html
 {% extends "django_dsfr_mail/email-frame.html" %}
@@ -28,7 +28,7 @@ INSTALLED_APPS = [
 ```
 
 3. En utilisant le modèle générique de [Template de Mail Gouvernemental - DSFR](https://gouvernementfr.github.io/dsfr-mail/) comme exemple, remplissez le `{% block body %}` de votre template avec les blocs souhaités.
-Le fichier DOCS.md explique comment utiliser chaque bloc.
+Le fichier docs/DOCS.md explique comment utiliser chaque bloc.
 Par exemple :
 
 ```html
@@ -42,3 +42,5 @@ Par exemple :
     {% include "django_dsfr_mail/blocks/25-footer.html" %}
 {% endblock body %}
 ```
+
+Les différents "blocs" à inclure dans vos templates ont été numérotés selon l'ordre dans lequel ils apparaissent dans le modèle générique de [Template de Mail Gouvernemental - DSFR](https://gouvernementfr.github.io/dsfr-mail/).
