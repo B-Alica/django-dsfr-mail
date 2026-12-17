@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-dsfr-mail"
-version = "0.0.1"
+version = "0.0.2"
 description = "A Django app to create dsfr-themed templates for emails"
 authors = [
     {name = "Alica Burlot",email = "alica.burlot@developpement-durable.gouv.fr"}
